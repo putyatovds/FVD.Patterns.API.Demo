@@ -7,6 +7,25 @@ A minimal, dependency-free example of consuming the **FVD Patterns API** from a 
 | Production | `https://pat4.api.fvd.bz/` | <https://pat4.api.fvd.bz/swagger> | <https://pat4.api.fvd.bz/openapi/v4.json> |
 | Staging | `https://staging-pat4.api.fvd.bz/` | <https://staging-pat4.api.fvd.bz/swagger> | <https://staging-pat4.api.fvd.bz/openapi/v4.json> |
 
+## License and API usage
+The demonstration source code in this repository is licensed under the [MIT License](LICENSE).
+
+The source code license does not grant any rights to access, collect, reproduce, or redistribute data provided by the
+FVD Patterns API.
+
+Access to and use of the FVD Patterns API is subject to:
+
+- [FVD Patterns API Usage Terms](USAGE_TERMS.md)
+- [Film & Vinyl Designs Terms and Conditions](https://filmvinyldesigns.com/terms-and-conditions)
+
+Unauthorized data scraping, harvesting, systematic data
+extraction, database replication, and circumvention of
+access restrictions are strictly prohibited.
+
+All rights in the FVD Patterns API and its proprietary
+content are reserved by Film & Vinyl Designs LLC and
+its respective licensors.
+
 ## Demo
 
 [`src/simple/index.html`](src/simple/index.html) is a single static page (plain HTML, CSS and JavaScript) that lets a user pick
@@ -17,7 +36,7 @@ image, covered vehicles, square footage, difficulty and price.
 
 Request access by sending the following information to [api@fvd.bz](mailto:api@fvd.bz):
 
-1. License key number.
+1. FVD License key number.
 2. List of domains/IPs you will be using to make API calls from.
 3. Brief description of your project.
 
